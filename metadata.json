@@ -1,0 +1,6 @@
+{
+  "name": "تطبيق مدرسي",
+  "description": "تطبيق مدرسي التعليمي لمراجعة وحل الأسئلة المنهجية والوزارية وتقييم الأداء والتمكن الأكاديمي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
